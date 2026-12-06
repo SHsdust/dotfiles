@@ -5,5 +5,7 @@
     "files.maxMemoryForLargeFilesMB": 21000,
     "editor.cursorStyle": "block",
     "window.zoomLevel": 1,
-    "git.autofetch": true
+    "git.autofetch": true,
+    "claudeCode.preferredLocation": "panel",
+    "terminal.integrated.suggest.enabled": false
 }

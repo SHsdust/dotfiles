@@ -65,14 +65,12 @@ HISTFILE=~/.zsh_history
 HISTSIZE=2147483647
 SAVEHIST=$HISTSIZE
 
-# ----------------------------------------------------------------------------
-#  miniconda
-# ----------------------------------------------------------------------------
-source /opt/miniconda/etc/profile.d/conda.sh
-
-
 
 # ----------------------------------------------------------------------------
 #  nvm
 # ----------------------------------------------------------------------------
 . /usr/share/nvm/init-nvm.sh
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/emrys/.local/bin:$PATH"

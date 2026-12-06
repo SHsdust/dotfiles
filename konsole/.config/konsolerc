@@ -11,9 +11,6 @@ Favorites=Profile 1.profile
 [General]
 ConfigVersion=1
 
-[KFileDialog Settings]
-detailViewIconSize=16
-
 [MainWindow]
 1920x1080 screen: Height=792
 1920x1080 screen: Width=988
